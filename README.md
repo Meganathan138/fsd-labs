@@ -98,7 +98,7 @@ index.html
 
 ## Author
 
-**Madan**
+**Meganathan**
 Engineering Student – Semester 4
 
 ---
